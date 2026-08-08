@@ -1,0 +1,1111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: "Poppins", sans-serif;
+
+    color: #654d58;
+
+    background: #fff8fb;
+
+    overflow-x: hidden;
+}
+
+
+/* =================================
+   FLOATING FLOWERS
+================================= */
+
+.flowers {
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    overflow: hidden;
+
+    z-index: 50;
+}
+
+
+.flowers span {
+    position: absolute;
+
+    top: -50px;
+
+    font-size: 22px;
+
+    animation: falling linear infinite;
+}
+
+
+.flowers span:nth-child(1) {
+    left: 5%;
+    animation-duration: 9s;
+}
+
+
+.flowers span:nth-child(2) {
+    left: 18%;
+    animation-duration: 12s;
+    animation-delay: 2s;
+}
+
+
+.flowers span:nth-child(3) {
+    left: 31%;
+    animation-duration: 10s;
+    animation-delay: 1s;
+}
+
+
+.flowers span:nth-child(4) {
+    left: 45%;
+    animation-duration: 13s;
+    animation-delay: 3s;
+}
+
+
+.flowers span:nth-child(5) {
+    left: 60%;
+    animation-duration: 9s;
+    animation-delay: 2s;
+}
+
+
+.flowers span:nth-child(6) {
+    left: 73%;
+    animation-duration: 11s;
+}
+
+
+.flowers span:nth-child(7) {
+    left: 86%;
+    animation-duration: 10s;
+    animation-delay: 3s;
+}
+
+
+.flowers span:nth-child(8) {
+    left: 95%;
+    animation-duration: 12s;
+}
+
+
+/* =================================
+   HOME
+================================= */
+
+.home {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+
+        radial-gradient(
+            circle at 15% 20%,
+            #ffffff,
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 85% 30%,
+            #ffd9e9,
+            transparent 35%
+        ),
+
+        linear-gradient(
+            135deg,
+            #fff4fa,
+            #ffe2ee,
+            #fff8ed
+        );
+}
+
+
+/* =================================
+   STARS
+================================= */
+
+.stars {
+
+    position: absolute;
+
+    top: 30px;
+
+    width: 100%;
+
+    text-align: center;
+
+    color: #d3a04a;
+
+    font-size: 21px;
+
+    animation: sparkle 2s infinite;
+}
+
+
+/* =================================
+   MOON
+================================= */
+
+.moon {
+
+    font-size: 75px;
+
+    margin-bottom: 10px;
+
+    animation: floating 4s ease-in-out infinite;
+}
+
+
+/* =================================
+   PINK + BLUE HEARTS
+================================= */
+
+.baby-hearts {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 5px 0 15px;
+
+    animation: floating 4s ease-in-out infinite;
+}
+
+
+.baby-hearts span {
+
+    font-size: 55px;
+
+    display: inline-block;
+
+    line-height: 1;
+}
+
+
+.pink-heart {
+
+    color: #f28aaa;
+
+    transform: rotate(-10deg);
+
+    text-shadow:
+        0 6px 15px rgba(242, 138, 170, .25);
+
+}
+
+
+.blue-heart {
+
+    color: #83bde8;
+
+    transform: rotate(10deg);
+
+    text-shadow:
+        0 6px 15px rgba(131, 189, 232, .25);
+
+}
+
+
+/* =================================
+   HOME TEXT
+================================= */
+
+.small-title {
+
+    color: #bb6285;
+
+    font-size: 15px;
+
+    font-weight: 500;
+}
+
+
+.home h1 {
+
+    margin-top: 5px;
+
+    font-family: "Great Vibes", cursive;
+
+    font-size: clamp(60px, 10vw, 95px);
+
+    line-height: 1;
+
+    color: #db417c;
+}
+
+
+.parents-name {
+
+    margin-top: 12px;
+
+    font-family: "Great Vibes", cursive;
+
+    font-size: clamp(38px, 6vw, 55px);
+
+    color: #76535f;
+}
+
+
+.parents-name span {
+
+    color: #e84c88;
+}
+
+
+.intro {
+
+    margin-top: 15px;
+
+    max-width: 500px;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    color: #806c75;
+}
+
+
+/* =================================
+   OPEN BUTTON
+================================= */
+
+.open-btn {
+
+    margin-top: 28px;
+
+    padding: 14px 30px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #ed548e,
+            #d73776
+        );
+
+    color: white;
+
+    font-family: "Poppins", sans-serif;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 12px 30px rgba(215, 55, 119, .25);
+
+    transition: .3s;
+}
+
+
+.open-btn:hover {
+
+    transform: translateY(-4px);
+
+}
+
+
+/* =================================
+   COMMON SECTIONS
+================================= */
+
+.invitation,
+.countdown-section,
+.prediction-section {
+
+    padding: 80px 20px;
+
+    text-align: center;
+}
+
+
+.section-heading {
+
+    max-width: 700px;
+
+    margin: 0 auto 38px;
+}
+
+
+.heading-icon {
+
+    font-size: 28px;
+}
+
+
+.section-heading p {
+
+    margin-top: 7px;
+
+    font-size: 14px;
+
+    color: #b57991;
+}
+
+
+.section-heading h2 {
+
+    margin-top: 5px;
+
+    font-family: "Great Vibes", cursive;
+
+    font-size: clamp(42px, 7vw, 62px);
+
+    color: #d94280;
+}
+
+
+/* =================================
+   INVITATION
+================================= */
+
+.invitation {
+
+    background:
+
+        linear-gradient(
+            180deg,
+            #fff9fc,
+            #ffffff
+        );
+}
+
+
+/* =================================
+   PARENTS
+================================= */
+
+.parents-card {
+
+    max-width: 600px;
+
+    margin: 0 auto 35px;
+
+    padding: 23px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 35px;
+
+    background: white;
+
+    border: 1px solid #f0d9e5;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 40px rgba(150, 80, 110, .08);
+}
+
+
+.parent {
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.parent small {
+
+    color: #a88a96;
+}
+
+
+.parent strong {
+
+    margin-top: 4px;
+
+    font-family: "Great Vibes", cursive;
+
+    font-size: 34px;
+
+    color: #c9457e;
+}
+
+
+.heart {
+
+    font-size: 28px;
+
+    color: #ed528e;
+}
+
+
+/* =================================
+   DETAILS
+================================= */
+
+.details-grid {
+
+    max-width: 850px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+}
+
+
+.detail-card {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 21px;
+
+    text-align: left;
+
+    background: white;
+
+    border: 1px solid #f1dce6;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(150, 80, 110, .06);
+}
+
+
+.full-card {
+
+    grid-column: 1 / -1;
+}
+
+
+.detail-icon {
+
+    min-width: 50px;
+
+    height: 50px;
+
+    display: grid;
+
+    place-items: center;
+
+    background: #fff0f6;
+
+    border-radius: 15px;
+
+    font-size: 22px;
+}
+
+
+.detail-card small {
+
+    color: #b18b99;
+
+    font-size: 11px;
+}
+
+
+.detail-card h3 {
+
+    margin-top: 4px;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+
+    color: #684f5a;
+}
+
+
+/* =================================
+   ADDRESS
+================================= */
+
+.address-card {
+
+    max-width: 850px;
+
+    margin: 24px auto 20px;
+
+    padding: 23px;
+
+    display: flex;
+
+    gap: 15px;
+
+    text-align: left;
+
+    background: #fff4f9;
+
+    border: 1px solid #f0d8e4;
+
+    border-radius: 20px;
+}
+
+
+.address-icon {
+
+    font-size: 24px;
+}
+
+
+.address-card h3 {
+
+    font-size: 16px;
+
+    margin-bottom: 8px;
+}
+
+
+.address-card p {
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    color: #8c7680;
+}
+
+
+/* =================================
+   MAP BUTTON
+================================= */
+
+.map-button {
+
+    display: inline-block;
+
+    padding: 14px 25px;
+
+    border-radius: 50px;
+
+    background: #e44782;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition: .3s;
+}
+
+
+.map-button:hover {
+
+    transform: translateY(-3px);
+
+}
+
+
+/* =================================
+   COUNTDOWN
+================================= */
+
+.countdown-section {
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #fff0f6,
+            #fff9ef
+        );
+}
+
+
+.timer {
+
+    max-width: 650px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 12px;
+}
+
+
+.time-box {
+
+    padding: 20px 10px;
+
+    background: white;
+
+    border: 1px solid #f0d9e4;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 25px rgba(150, 80, 110, .06);
+}
+
+
+.time-box strong {
+
+    display: block;
+
+    font-size: clamp(28px, 5vw, 42px);
+
+    color: #d9417d;
+}
+
+
+.time-box span {
+
+    font-size: 10px;
+
+    color: #9c7e89;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+}
+
+
+.countdown-note {
+
+    margin-top: 22px;
+
+    color: #927b84;
+
+    font-size: 13px;
+}
+
+
+/* =================================
+   VOTING
+================================= */
+
+.prediction-text {
+
+    margin-bottom: 30px;
+
+    color: #907b84;
+
+    font-size: 14px;
+}
+
+
+.vote-container {
+
+    max-width: 600px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+}
+
+
+.vote-card {
+
+    padding: 25px;
+
+    border-radius: 25px;
+
+    cursor: pointer;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 8px;
+
+    font-family: "Poppins", sans-serif;
+
+    transition: .3s;
+}
+
+
+.vote-card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+
+.vote-emoji {
+
+    font-size: 43px;
+}
+
+
+.vote-card strong {
+
+    font-size: 17px;
+}
+
+
+.vote-card small {
+
+    font-size: 12px;
+}
+
+
+.boy {
+
+    color: #4280ad;
+
+    background: #edf7ff;
+
+    border: 1px solid #cce7fa;
+}
+
+
+.girl {
+
+    color: #c14f7d;
+
+    background: #fff0f6;
+
+    border: 1px solid #f2d4e3;
+}
+
+
+.vote-message {
+
+    margin-top: 22px;
+
+    color: #947d87;
+
+    font-size: 13px;
+}
+
+
+/* =================================
+   THANK YOU
+================================= */
+
+.thank-you {
+
+    min-height: 55vh;
+
+    padding: 75px 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #ffe6f1,
+            #fff7ea
+        );
+}
+
+
+.thank-stars {
+
+    color: #d2a04c;
+}
+
+
+.final-moon {
+
+    font-size: 52px;
+
+    margin: 10px;
+}
+
+
+.thank-you h2 {
+
+    font-family: "Great Vibes", cursive;
+
+    font-size: 62px;
+
+    color: #d9407d;
+}
+
+
+.thank-you p {
+
+    color: #8d747e;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+}
+
+
+.final-names {
+
+    margin: 17px 0 7px;
+
+    font-family: "Great Vibes", cursive;
+
+    font-size: 37px;
+
+    color: #765460;
+}
+
+
+/* =================================
+   ANIMATIONS
+================================= */
+
+@keyframes falling {
+
+    0% {
+
+        transform:
+            translateY(-50px)
+            rotate(0deg);
+
+    }
+
+    100% {
+
+        transform:
+            translateY(110vh)
+            rotate(360deg);
+
+    }
+
+}
+
+
+@keyframes floating {
+
+    0%, 100% {
+
+        transform:
+            translateY(0);
+
+    }
+
+    50% {
+
+        transform:
+            translateY(-7px);
+
+    }
+
+}
+
+
+@keyframes sparkle {
+
+    0%, 100% {
+
+        opacity: .4;
+
+    }
+
+    50% {
+
+        opacity: 1;
+
+    }
+
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 600px) {
+
+
+    .home {
+
+        min-height: 100svh;
+
+        padding: 40px 18px;
+
+    }
+
+
+    .moon {
+
+        font-size: 65px;
+
+    }
+
+
+    .baby-hearts span {
+
+        font-size: 46px;
+
+    }
+
+
+    .small-title {
+
+        font-size: 13px;
+
+    }
+
+
+    .home h1 {
+
+        font-size: 58px;
+
+    }
+
+
+    .parents-name {
+
+        font-size: 37px;
+
+    }
+
+
+    .intro {
+
+        font-size: 12px;
+
+    }
+
+
+    .invitation,
+    .countdown-section,
+    .prediction-section {
+
+        padding: 65px 16px;
+
+    }
+
+
+    .section-heading h2 {
+
+        font-size: 43px;
+
+    }
+
+
+    .parents-card {
+
+        gap: 18px;
+
+        padding: 20px 12px;
+
+    }
+
+
+    .parent strong {
+
+        font-size: 28px;
+
+    }
+
+
+    .details-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .full-card {
+
+        grid-column: auto;
+
+    }
+
+
+    .address-card {
+
+        padding: 18px;
+
+    }
+
+
+    .address-card p {
+
+        font-size: 11px;
+
+    }
+
+
+    .timer {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+
+    .vote-container {
+
+        grid-template-columns: 1fr;
+
+        max-width: 330px;
+
+    }
+
+
+    .thank-you h2 {
+
+        font-size: 55px;
+
+    }
+
+
+    .final-names {
+
+        font-size: 32px;
+
+    }
+
+}
